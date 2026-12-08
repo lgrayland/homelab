@@ -67,3 +67,7 @@ include:
   - ./compose/portracker.yml
 
   - ./compose/umami/docker-compose.yml
+
+  # Local AI
+  - ./compose/ollama/docker-compose.yml
+  - ./compose/open-webui/docker-compose.yml
